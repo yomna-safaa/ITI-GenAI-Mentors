@@ -30,7 +30,7 @@ def letter_grade(average: float) -> str:
 def parse_mark(row: dict[str, str], column: str) -> float:
     raw_value = (row.get(column) or "").strip()
     if not raw_value:
-        raise ValueError(f"missing mark for {column}")
+        return 0.0
 
     try:
         mark = float(raw_value)

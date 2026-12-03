@@ -4,13 +4,24 @@ Student Marks Analyzer - Test Log
 Command: python student_marks.py marks.csv
 Student: Ahmed | Average: 85.00 | Grade: B
 Student: Sara | Average: 92.00 | Grade: A
+Student: Omar | Average: 79.75 | Grade: C
+Student: Nour | Average: 71.00 | Grade: C
+Student: Mariam | Average: 92.75 | Grade: A
 Exit status: 0
 
-=== Missing and Out-of-Range Marks ===
+=== Missing Mark Assumed as Zero ===
 Command: python student_marks.py marks_missing.csv
 Student: Ahmed | Average: 85.00 | Grade: B
-Error: line 3: Sara: missing mark for midterm
-Error: line 4: Omar: mark above 100 for midterm: 105.0
+Student: Sara | Average: 69.50 | Grade: D
+Student: Omar | Average: 75.75 | Grade: C
+Exit status: 0
+
+=== Marks Above 100 or Below 0 ===
+Command: python student_marks.py marks_out_of_range.csv
+Student: Ahmed | Average: 85.00 | Grade: B
+Student: Nour | Average: 71.00 | Grade: C
+Error: line 3: Sara: mark above 100 for midterm: 110.0
+Error: line 4: Omar: mark below 0 for midterm: -5.0
 Exit status: 0
 
 === Missing File ===

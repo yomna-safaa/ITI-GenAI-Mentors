@@ -31,12 +31,18 @@ Student: Sara | Average: 92.00 | Grade: A
 - F: below 60
 
 ## Requirements
-- Handle those 3 edge cases:
+
+- Handle those edge cases:
     - empty file
-    - missing mark
-    - mark above 100
+    - missing mark -> assume 0
+    - mark above 100 or below 0
 
 ## Validation
+
+Create sample csv files with 3 to 5 students
+
 - Test with `marks.csv`.
 - Test with a missing file.
 - Make up a `marks_missing.csv` file with some missing values and test with it.
+- Test with an empty file
+- Test with some values above 100 or below 0
