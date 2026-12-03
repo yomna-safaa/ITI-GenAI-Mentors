@@ -1,0 +1,25 @@
+Student Marks Analyzer - Test Log
+
+=== Valid CSV ===
+Command: python student_marks.py marks.csv
+Student: Ahmed | Average: 85.00 | Grade: B
+Student: Sara | Average: 92.00 | Grade: A
+Exit status: 0
+
+=== Missing and Out-of-Range Marks ===
+Command: python student_marks.py marks_missing.csv
+Student: Ahmed | Average: 85.00 | Grade: B
+Error: line 3: Sara: missing mark for midterm
+Error: line 4: Omar: mark above 100 for midterm: 105.0
+Exit status: 0
+
+=== Missing File ===
+Command: python student_marks.py missing.csv
+Error: file not found: missing.csv
+Exit status: 1
+
+=== Empty File ===
+Command: python student_marks.py empty_marks.csv
+Error: empty CSV file
+Exit status: 1
+
